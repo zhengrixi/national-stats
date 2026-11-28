@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — China in Numbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">China in Numbers<small>National Statistics Atlas</small></div>
+  <div class="edition">Population — who lives in China, and how that is changing.</div>
+</header>
+<nav class="main">
+  <a href="index.html">Overview</a>
+  <a href="population.html">Population</a>
+  <a href="economy.html">Economy</a>
+  <a href="living.html">Income &amp; Living</a>
+  <a href="regions.html">Regions</a>
+</nav>
+<main>
+  <p class="lede">At the end of 2024 China had <strong>1,408.28 million residents</strong> — 1.39 million fewer
+  than a year earlier. Births recovered a little in the year of the dragon, but deaths still outnumbered them,
+  and the population is ageing quickly: more than one resident in five is now over 60.</p>
+
+  <section class="kpis">
+    <div class="kpi"><span>Total population</span><strong>1,408.28 M</strong><em>end of 2024</em></div>
+    <div class="kpi"><span>Births 2024</span><strong>9.54 M</strong><em>deaths 10.93 M</em></div>
+    <div class="kpi"><span>Natural growth</span><strong>−0.99 ‰</strong><em>per thousand residents</em></div>
+    <div class="kpi"><span>Life expectancy</span><strong>79.0 years</strong><em>at birth</em></div>
+  </section>
+
+  <section class="card">
+    <h2>Age structure explorer</h2>
+    <p class="unit">Share of the population in each age band — pick a year</p>
+    <div class="btnrow" role="group" aria-label="Choose a year">
+      <button class="btn" data-age-year="2000">2000</button>
+      <button class="btn" data-age-year="2010">2010</button>
+      <button class="btn" data-age-year="2024">2024</button>
+    </div>
+    <div class="row">
+      <div id="age-donut"></div>
+      <div>
+        <ul class="legend" id="age-legend"></ul>
+        <p id="age-note"></p>
+        <p>In 2024 the 60-and-over group numbered <strong>310.31 million</strong> people (22.0%),
+        and the 65-and-over group <strong>220.23 million</strong> (15.6%). The working-age band
+        (16–59) held 857.98 million, down from seven in ten residents in 2010 to six in ten today.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="split">
+    <section class="card">
+      <h2>Births per year</h2>
+      <p class="unit">millions of babies born</p>
+      <div id="births-chart"></div>
+      <p>Births halved between 2016 and 2023 as smaller cohorts reached childbearing age,
+      then ticked up to 9.54 million in 2024.</p>
+    </section>
+    <section class="card">
+      <h2>Urban and rural</h2>
+      <p class="unit">residents, end of 2024, millions</p>
+      <div id="urban-split"></div>
+      <p>Two of every three residents now live in towns and cities: 943.50 million urban against
+      464.78 million rural, an urbanization rate of 67.00%. Men numbered 719.09 million (51.1%)
+      and women 689.19 million (48.9%).</p>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Total population, 2014–2024</h2>
+    <p class="unit">millions at each year end</p>
+    <div id="pop-trend"></div>
+    <p>Growth slowed through the 2010s, the total peaked at 1,412.60 million at the end of 2021,
+    and 2022–2024 brought the first sustained declines in six decades.</p>
+  </section>
+</main>
+<footer>
+  <nav>
+    <a href="index.html">Overview</a><a href="population.html">Population</a><a href="economy.html">Economy</a><a href="living.html">Income &amp; Living</a><a href="regions.html">Regions</a>
+  </nav>
+  Figures: National Bureau of Statistics of China, annual statistical releases (2024 data, published 2025). Independent showcase, not an official site.
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

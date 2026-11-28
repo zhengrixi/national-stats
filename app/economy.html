@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — China in Numbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">China in Numbers<small>National Statistics Atlas</small></div>
+  <div class="edition">Economy — output, sectors and the main indicators of 2024.</div>
+</header>
+<nav class="main">
+  <a href="index.html">Overview</a>
+  <a href="population.html">Population</a>
+  <a href="economy.html">Economy</a>
+  <a href="living.html">Income &amp; Living</a>
+  <a href="regions.html">Regions</a>
+</nav>
+<main>
+  <p class="lede">Gross domestic product reached <strong>134.91 trillion yuan in 2024</strong>, growing
+  <strong>5.0% in real terms</strong>. Per-capita GDP was 95,749 yuan. Services now account for well over
+  half of all output, and the economy has nearly doubled in size in a decade.</p>
+
+  <section class="kpis">
+    <div class="kpi"><span>GDP 2024</span><strong>134.91 T yuan</strong><em>current prices</em></div>
+    <div class="kpi"><span>Real growth</span><strong>+5.0%</strong><em>year on year</em></div>
+    <div class="kpi"><span>GDP per capita</span><strong>95,749 yuan</strong><em>2024</em></div>
+    <div class="kpi"><span>Foreign trade</span><strong>43.85 T yuan</strong><em>goods, up 5.0%</em></div>
+  </section>
+
+  <section class="card">
+    <h2>What the economy produces</h2>
+    <p class="unit">GDP by sector, 2024</p>
+    <div class="row">
+      <div id="sector-donut"></div>
+      <div>
+        <ul class="legend" id="sector-legend"></ul>
+        <p>The tertiary sector — retail, transport, finance, technology and public services — produced
+        76.56 trillion yuan of value added. Industry and construction made 49.21 trillion, and farming,
+        forestry and fishing 9.14 trillion, even as grain output set a record.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>A decade of GDP</h2>
+    <p class="unit">trillion yuan, current prices</p>
+    <div id="gdp-trend"></div>
+    <p>Measured at current prices, GDP rose from 68.9 trillion yuan in 2015 to 134.9 trillion in 2024.</p>
+  </section>
+
+  <section class="card">
+    <h2>Main indicators, 2024</h2>
+    <p class="unit">Type to filter the table — try “trade”, “investment” or “grain”</p>
+    <input type="search" id="econ-search" placeholder="Filter indicators…" aria-label="Filter indicators">
+    <span class="count" id="econ-search-count"></span>
+    <table id="econ-table">
+      <thead><tr><th>Indicator</th><th class="num">2024 figure</th><th>Change / note</th></tr></thead>
+      <tbody>
+        <tr><td>Retail sales of consumer goods</td><td class="num">48.79 trillion yuan</td><td>+3.5% year on year</td></tr>
+        <tr><td>Fixed-asset investment</td><td class="num">51.44 trillion yuan</td><td>+3.1%, excluding rural households</td></tr>
+        <tr><td>Foreign trade in goods</td><td class="num">43.85 trillion yuan</td><td>+5.0%, imports plus exports</td></tr>
+        <tr><td>Grain output</td><td class="num">706.5 million tonnes</td><td>First year above 700 million tonnes</td></tr>
+        <tr><td>Consumer price index</td><td class="num">+0.2%</td><td>2024 average over 2023</td></tr>
+        <tr><td>Urban surveyed unemployment</td><td class="num">5.1%</td><td>Annual average; 12.56 M new urban jobs</td></tr>
+        <tr><td>Per-capita GDP</td><td class="num">95,749 yuan</td><td>Real GDP growth +5.0%</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<footer>
+  <nav>
+    <a href="index.html">Overview</a><a href="population.html">Population</a><a href="economy.html">Economy</a><a href="living.html">Income &amp; Living</a><a href="regions.html">Regions</a>
+  </nav>
+  Figures: National Bureau of Statistics of China, annual statistical releases (2024 data, published 2025). Independent showcase, not an official site.
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income &amp; Living — China in Numbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">China in Numbers<small>National Statistics Atlas</small></div>
+  <div class="edition">Income &amp; living — earnings, prices, jobs, health and the environment.</div>
+</header>
+<nav class="main">
+  <a href="index.html">Overview</a>
+  <a href="population.html">Population</a>
+  <a href="economy.html">Economy</a>
+  <a href="living.html">Income &amp; Living</a>
+  <a href="regions.html">Regions</a>
+</nav>
+<main>
+  <p class="lede">Per-capita disposable income reached <strong>41,314 yuan in 2024</strong>, up 5.1% in
+  nominal terms and <strong>5.3% after inflation</strong>. Consumer prices were almost flat (+0.2%),
+  cities created 12.56 million jobs, and the air kept getting cleaner.</p>
+
+  <section class="kpis">
+    <div class="kpi"><span>Disposable income</span><strong>41,314 yuan</strong><em>per person, 2024</em></div>
+    <div class="kpi"><span>Median income</span><strong>34,707 yuan</strong><em>half earn more, half less</em></div>
+    <div class="kpi"><span>Consumer prices</span><strong>+0.2%</strong><em>CPI, 2024 average</em></div>
+    <div class="kpi"><span>New urban jobs</span><strong>12.56 M</strong><em>created in 2024</em></div>
+  </section>
+
+  <section class="card">
+    <h2>Urban, national and rural incomes</h2>
+    <p class="unit">per-capita disposable income, yuan per year</p>
+    <div id="income-split"></div>
+    <p>An urban resident's disposable income averaged 54,188 yuan against 23,119 yuan in the countryside —
+    a ratio of 2.34, narrowing slowly year by year. The median resident, at 34,707 yuan, sits at 84% of the mean.</p>
+  </section>
+
+  <section class="card">
+    <h2>Living-standards indicators</h2>
+    <p class="unit">Search the table — try “income”, “jobs”, “air” or “forest”</p>
+    <input type="search" id="living-search" placeholder="Search indicators…" aria-label="Search indicators">
+    <span class="count" id="living-search-count"></span>
+    <table id="living-table">
+      <thead><tr><th>Indicator</th><th>Group</th><th class="num">2024 figure</th><th>Detail</th></tr></thead>
+      <tbody>
+        <tr><td>Per-capita disposable income</td><td>Income</td><td class="num">41,314 yuan</td><td>Up 5.1% nominal, 5.3% in real terms</td></tr>
+        <tr><td>Urban disposable income</td><td>Income</td><td class="num">54,188 yuan</td><td>Per urban resident</td></tr>
+        <tr><td>Rural disposable income</td><td>Income</td><td class="num">23,119 yuan</td><td>Per rural resident; urban–rural ratio 2.34</td></tr>
+        <tr><td>Median disposable income</td><td>Income</td><td class="num">34,707 yuan</td><td>84% of the mean</td></tr>
+        <tr><td>Consumer price index</td><td>Prices</td><td class="num">+0.2%</td><td>2024 average over 2023</td></tr>
+        <tr><td>Retail sales</td><td>Consumption</td><td class="num">48.79 trillion yuan</td><td>Up 3.5% year on year</td></tr>
+        <tr><td>New urban jobs</td><td>Employment</td><td class="num">12.56 million</td><td>Created during 2024</td></tr>
+        <tr><td>Urban unemployment rate</td><td>Employment</td><td class="num">5.1%</td><td>Surveyed rate, annual average</td></tr>
+        <tr><td>Life expectancy</td><td>Health</td><td class="num">79.0 years</td><td>Average life expectancy at birth</td></tr>
+        <tr><td>PM2.5 concentration</td><td>Environment</td><td class="num">29.3 µg/m³</td><td>Average across prefecture-level cities — the air quality measure</td></tr>
+        <tr><td>Forest coverage</td><td>Environment</td><td class="num">over 25%</td><td>Share of land area under forest</td></tr>
+        <tr><td>Grain output</td><td>Food</td><td class="num">706.5 million tonnes</td><td>First year above 700 million tonnes</td></tr>
+      </tbody>
+    </table>
+    <p>Use the search box: every row above can be found by its name, its group or any word in its detail —
+    “air” finds the PM2.5 row, “forest” the coverage row.</p>
+  </section>
+</main>
+<footer>
+  <nav>
+    <a href="index.html">Overview</a><a href="population.html">Population</a><a href="economy.html">Economy</a><a href="living.html">Income &amp; Living</a><a href="regions.html">Regions</a>
+  </nav>
+  Figures: National Bureau of Statistics of China, annual statistical releases (2024 data, published 2025). Independent showcase, not an official site.
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

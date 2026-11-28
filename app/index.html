@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China in Numbers — National Statistics Atlas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">China in Numbers<small>National Statistics Atlas</small></div>
+  <div class="edition">The 2024 annual edition — population, economy, living standards and the provinces, in plain figures.</div>
+</header>
+<nav class="main">
+  <a href="index.html">Overview</a>
+  <a href="population.html">Population</a>
+  <a href="economy.html">Economy</a>
+  <a href="living.html">Income &amp; Living</a>
+  <a href="regions.html">Regions</a>
+</nav>
+<main>
+  <p class="lede">China ended 2024 with <strong>1,408.28 million people</strong>, an economy of
+  <strong>134.91 trillion yuan</strong> and average disposable income of <strong>41,314 yuan</strong>.
+  This atlas walks through the headline numbers — how the population is changing, what the economy
+  produces, how people live, and how the provinces compare.</p>
+
+  <section class="kpis">
+    <div class="kpi"><span>Population, end 2024</span><strong>1,408.28 M</strong><em>down 1.39 M on the year</em></div>
+    <div class="kpi"><span>GDP 2024</span><strong>134.91 T yuan</strong><em>up 5.0% in real terms</em></div>
+    <div class="kpi"><span>Disposable income</span><strong>41,314 yuan</strong><em>per person, up 5.3% real</em></div>
+    <div class="kpi"><span>Urbanization</span><strong>67.00%</strong><em>943.50 M urban residents</em></div>
+  </section>
+
+  <section class="card">
+    <h2 id="home-chart-title">Gross domestic product</h2>
+    <p class="unit" id="home-chart-unit">trillion yuan, current prices</p>
+    <div class="btnrow" role="group" aria-label="Choose a series">
+      <button class="btn" data-metric="gdp">GDP</button>
+      <button class="btn" data-metric="population">Population</button>
+      <button class="btn" data-metric="births">Births</button>
+    </div>
+    <div id="home-chart"></div>
+    <p id="home-chart-blurb"></p>
+  </section>
+
+  <div class="split">
+    <section class="card">
+      <h2>Explore the atlas</h2>
+      <p><a href="population.html"><strong>Population</strong></a> — births, deaths, ageing and the urban–rural split, with an age-structure explorer for 2000, 2010 and 2024.</p>
+      <p><a href="economy.html"><strong>Economy</strong></a> — GDP by sector, a decade of growth, and a searchable table of the main 2024 indicators.</p>
+      <p><a href="living.html"><strong>Income &amp; living</strong></a> — what people earn, what prices did, jobs, air quality and the environment.</p>
+      <p><a href="regions.html"><strong>Regions</strong></a> — the fifteen largest provincial economies, sortable, with a province-by-province detail panel.</p>
+    </section>
+    <section class="card">
+      <h2>2024 at a glance</h2>
+      <ul>
+        <li>Births rose to <strong>9.54 million</strong>; deaths were 10.93 million, so natural growth was −0.99 per thousand.</li>
+        <li>Services produced <strong>56.7%</strong> of GDP; industry and construction 36.5%; agriculture 6.8%.</li>
+        <li>Grain output passed <strong>700 million tonnes</strong> for the first time: 706.5 million tonnes.</li>
+        <li>Life expectancy reached <strong>79.0 years</strong>; average PM2.5 fell to 29.3 µg/m³.</li>
+        <li>Guangdong's GDP of <strong>14.16 trillion yuan</strong> would rank among the world's ten largest economies.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer>
+  <nav>
+    <a href="index.html">Overview</a><a href="population.html">Population</a><a href="economy.html">Economy</a><a href="living.html">Income &amp; Living</a><a href="regions.html">Regions</a>
+  </nav>
+  Figures: National Bureau of Statistics of China, annual statistical releases (2024 data, published 2025). Independent showcase, not an official site.
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

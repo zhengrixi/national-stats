@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regions — China in Numbers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">China in Numbers<small>National Statistics Atlas</small></div>
+  <div class="edition">Regions — the provincial economies side by side.</div>
+</header>
+<nav class="main">
+  <a href="index.html">Overview</a>
+  <a href="population.html">Population</a>
+  <a href="economy.html">Economy</a>
+  <a href="living.html">Income &amp; Living</a>
+  <a href="regions.html">Regions</a>
+</nav>
+<main>
+  <p class="lede">Two provinces — <strong>Guangdong (14.16 trillion yuan)</strong> and
+  <strong>Jiangsu (13.70 trillion)</strong> — produce more than a fifth of national GDP between them.
+  The table below lists the fifteen largest provincial economies of 2024: click a column heading to
+  sort it, click a row (or use the picker) to inspect a province.</p>
+
+  <section class="card">
+    <h2>Provincial GDP, top ten</h2>
+    <p class="unit">trillion yuan, 2024</p>
+    <div id="province-chart"></div>
+  </section>
+
+  <section class="card">
+    <h2>Province detail</h2>
+    <p class="unit">Choose a province</p>
+    <select id="province-select" aria-label="Choose a province"></select>
+    <h3 id="detail-name">Guangdong</h3>
+    <div id="detail-body"></div>
+  </section>
+
+  <section class="card">
+    <h2>The fifteen largest provincial economies</h2>
+    <p class="unit">GDP in trillion yuan; population in millions (resident, approximate); GDP per resident in yuan. “—” means the province is outside the published top-ten population table used here. Click a heading to sort.</p>
+    <table id="province-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th data-sort="name">Province<span class="arrow"></span></th>
+          <th data-sort="gdp" class="num">GDP (T yuan)<span class="arrow"></span></th>
+          <th data-sort="pop" class="num">Population (M)<span class="arrow"></span></th>
+          <th data-sort="perCapita" class="num">GDP per resident<span class="arrow"></span></th>
+        </tr>
+      </thead>
+      <tbody id="province-body"></tbody>
+    </table>
+    <p>The top ten provinces by GDP together account for about 61% of national output.
+    Guangdong also holds the largest resident population, 127.8 million — more than all but a
+    handful of countries.</p>
+  </section>
+</main>
+<footer>
+  <nav>
+    <a href="index.html">Overview</a><a href="population.html">Population</a><a href="economy.html">Economy</a><a href="living.html">Income &amp; Living</a><a href="regions.html">Regions</a>
+  </nav>
+  Figures: National Bureau of Statistics of China, annual statistical releases (2024 data, published 2025). Independent showcase, not an official site.
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
